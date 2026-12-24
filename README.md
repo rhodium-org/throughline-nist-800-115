@@ -26,6 +26,23 @@ It lets a team ground its security testing in the NIST methodology: "our assessm
 3.11.0 reports the reference as `namespace-unresolved`. It pairs naturally with the
 GOV.UK "Vulnerability and penetration testing" guidance in `throughline-govuk-testing`.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking an item:** find its section (`attrs.source_ref`, such as `NIST SP 800-115
+  §3.1`) in [NIST SP 800-115](https://csrc.nist.gov/pubs/sp/800/115/final).
+- **Sharing your copy:** the NIST text is in the public domain in the United States. See
+  [NOTICE](NOTICE).
+
 ## Shape
 
 One root intent → 6 category/phase `user_requirement`s → 25 technique/activity
